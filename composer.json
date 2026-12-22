@@ -1,0 +1,10 @@
+{
+    "name": "quizb/giliran",
+    "description": "Giliran - antrean dan booking untuk usaha kecil",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "chillerlan/php-qrcode": "^5.0"
+    },
+    "config": { "platform": { "php": "8.2.0" } }
+}
